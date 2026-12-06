@@ -1,0 +1,117 @@
+{
+  "info": {
+    "name": "Red de bicicletas (MongoDB)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "url",
+      "value": "http://localhost:3000"
+    }
+  ],
+  "item": [
+    {
+      "name": "Listar bicicletas",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{url}}/api/bicicletas",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "bicicletas"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Crear bicicleta",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{url}}/api/bicicletas/create",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "bicicletas",
+            "create"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"code\": 3,\n  \"color\": \"verde\",\n  \"modelo\": \"urbana\",\n  \"lat\": 20.97,\n  \"lng\": -89.6\n}"
+        }
+      }
+    },
+    {
+      "name": "Actualizar bicicleta",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{url}}/api/bicicletas/update",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "bicicletas",
+            "update"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"code\": 3,\n  \"color\": \"negro\",\n  \"modelo\": \"montana\",\n  \"lat\": 20.98,\n  \"lng\": -89.61\n}"
+        }
+      }
+    },
+    {
+      "name": "Eliminar bicicleta",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{url}}/api/bicicletas/delete",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "bicicletas",
+            "delete"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"code\": 3\n}"
+        }
+      }
+    }
+  ]
+}
